@@ -5,9 +5,12 @@
   "author": "iniestarchen",
   "license": "Apache-2.0",
   "description": "Exponentially compress a classical string into a quantum fingerprint for equality testing.",
+  "owner": "openqc",
+  "scope": "catalog",
+  "access": "open",
+  "implementation_mode": "catalog_synced",
   "industries": [
-    "cryptography",
-    "education"
+    "cryptography"
   ],
   "techniques": [
     "gate"
@@ -21,9 +24,10 @@
     "communication-complexity",
     "exponential-compression"
   ],
-  "access": "open",
-  "source": "official",
   "metadata": {
     "year_introduced": 2001
-  }
+  },
+  "circuit_qasm_path": "circuit.qasm",
+  "template_path": "template.py",
+  "status": "available"
 }
